@@ -1,6 +1,6 @@
 Welcome to the my-neovim-config wiki!
 
-## This specially for M1 user because I have an Mac M1 and I set it up there and it is working. I keep updating the repo as I find something useful like recently I have added autosave plugin and tokyonight colorscheme.
+### This specially for M1 user because I have an Mac M1 and I set it up there and it is working. I keep updating the repo as I find something useful like recently I have added autosave plugin and tokyonight colorscheme.
 
 
 1. Just clone the repo using`git clone <my repo url here>`
